@@ -87,6 +87,7 @@ def new_doc():
     driver.find_element(By.XPATH,"//input[@name='document']").send_keys("/home/suraksha/Downloads/Correct_Doc.pdf.docx")
     time.sleep(10)
 
+
     scroll_into_view_if_needed()
 
 
